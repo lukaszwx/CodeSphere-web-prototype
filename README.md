@@ -50,3 +50,9 @@ O projeto segue uma identidade visual minimalista:
 ---
 
 ## Estrutura do Projeto
+CodeSphere/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
